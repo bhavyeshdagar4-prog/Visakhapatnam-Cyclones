@@ -1,0 +1,12 @@
+streamlit
+pandas
+numpy
+requests
+joblib
+scikit-learn
+folium
+streamlit-folium
+geopy
+gTTS
+watchdog
+twilio   
